@@ -1,2 +1,2 @@
 # animator
-Stock Market Candlestick Animator
+An animated candlestick simulator built using Gleam.
